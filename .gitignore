@@ -1,0 +1,15 @@
+# Ignore practice folders
+kids_english_teacher/
+neat_english_teacher/
+동물/
+음식_카페/
+일상_소품/
+풍경_여행/
+
+# Ignore practice text and CSV files
+*.txt
+*.csv
+
+# Ignore node_modules and logs
+node_modules/
+*.log

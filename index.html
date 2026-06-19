@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="코코 선생님(Teacher Coco)의 밝고 경쾌한 유아 영어 교실! 노래, 율동, 미술로 영어를 쉽고 재미있게 배워요.">
+  <title>Teacher Coco - Play & Learn English!</title>
+  
+  <!-- FontAwesome Icons for clean contact indicators -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Local Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header id="header">
+    <div class="container navbar">
+      <a href="#home" class="logo" id="logoLink">
+        <span class="logo-icon">🎈</span>
+        Teacher Coco
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" id="navHome">Home</a></li>
+        <li><a href="#about" id="navAbout">About Me</a></li>
+        <li><a href="#programs" id="navPrograms">Programs</a></li>
+        <li><a href="#reviews" id="navReviews">Reviews</a></li>
+        <li><a href="#contact" class="nav-btn" id="navContact">상담 신청하기</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <span>✨</span> Fun & Active English Playground
+        </div>
+        <h1 class="hero-title">
+          Play, Sing, and<br>
+          <span class="highlight title-highlight">Learn English!</span>
+        </h1>
+        <p class="hero-desc">
+          안녕하세요! 유아 영어전문 강사 <strong>코코 선생님</strong>입니다. 
+          어려운 공부가 아닌 신나는 놀이로, 아이들의 첫 영어 여정을 즐겁고 행복한 기억으로 채워줍니다!
+        </p>
+        <div class="hero-buttons">
+          <a href="#programs" class="btn btn-primary" id="heroBtnPrograms">
+            수업 구경하기 <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary" id="heroBtnContact">
+            무료 상담 받기
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-visual reveal">
+        <div class="avatar-wrapper">
+          <img src="teacher_avatar.png" alt="Teacher Coco Profile" class="teacher-img">
+        </div>
+        <!-- Playful floating decorators -->
+        <div class="floating-item f-star">⭐</div>
+        <div class="floating-item f-abc">ABC</div>
+        <div class="floating-item f-apple">🍎</div>
+        <div class="floating-item f-balloon">🎈</div>
+      </div>
+    </div>
+    
+    <!-- Wave shape divider -->
+    <div class="hero-wave">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,57.05,18.3,88.43,26.85,153.6,44.69,242.27,69.57,321.39,56.44Z" class="shape-fill"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-graphics reveal">
+        <div class="polaroid">
+          <img src="classroom_story.png" alt="Classroom Storytelling">
+          <div class="polaroid-caption">Happy English Time! 📖</div>
+        </div>
+        <div class="about-badge-card">
+          <h4>5+ Years</h4>
+          <p>아이들과 함께한 소중한 시간</p>
+        </div>
+      </div>
+      
+      <div class="about-content reveal">
+        <span class="section-tag">About Me</span>
+        <h3>사랑과 에너지가 가득한<br>코코 선생님을 소개합니다! 👋</h3>
+        <p class="about-philosophy">
+          유아기는 영어에 대한 긍정적인 첫인상을 심어주는 가장 중요한 시기입니다. 
+          주입식 교육이 아닌 온몸으로 직접 소통하고 느끼는 전신반응교수법(TPR)과 놀이 중심 활동을 통해, 아이들이 영어에 푹 빠져들 수 있도록 이끌어갑니다.
+        </p>
+        
+        <ul class="credential-list">
+          <li class="credential-item">
+            <div class="credential-icon">🎓</div>
+            <div class="credential-info">
+              <h4>유아 영어 교육 자격 & 전공</h4>
+              <p>TESOL 유아영어지도사 자격 보유 & 아동교육학 전공</p>
+            </div>
+          </li>
+          <li class="credential-item">
+            <div class="credential-icon">🏫</div>
+            <div class="credential-info">
+              <h4>풍부한 교육 기관 출강 경력</h4>
+              <p>유명 영어유치원, 놀이학교, 문화센터 및 국공립 어린이집 5년 이상 출강</p>
+            </div>
+          </li>
+          <li class="credential-item">
+            <div class="credential-icon">🎨</div>
+            <div class="credential-info">
+              <h4>놀이 및 예술 융합형 교육</h4>
+              <p>음악, 미술, 신체 놀이와 스토리텔링을 결합한 다채로운 자체 제작 교재 활용</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="programs" id="programs">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Programs</span>
+        <h2 class="section-title">아이 맞춤형 오감 놀이 클래스</h2>
+        <p class="section-desc">연령과 성향에 따라 다양하게 구성된 재미있는 놀이 영어 프로그램입니다.</p>
+      </div>
+      
+      <div class="programs-grid">
+        <!-- Card 1 -->
+        <div class="program-card p-art reveal">
+          <div class="program-icon-box">🎨</div>
+          <h3>Phonics & Creative Art</h3>
+          <p>알파벳과 음가를 억지로 외우지 않아요! 다양한 미술 만들기 활동과 그리기 작업을 통해 오감으로 자연스럽게 파닉스 발음을 기억하고 말하게 됩니다.</p>
+          <ul class="program-features">
+            <li>알파벳 파닉스 찬트 송</li>
+            <li>다양한 재료를 활용한 만들기</li>
+            <li>직관적 발음 연상 미술 놀이</li>
+          </ul>
+          <a href="#contact" class="program-btn" id="progBtnArt">상담 문의하기 <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="program-card p-music reveal">
+          <div class="program-icon-box">🎵</div>
+          <h3>Sing & Active Move</h3>
+          <p>마더구스와 신나는 영어 동요에 맞춰 노래하고 춤추며 영어를 배웁니다. 대근육 발달 게임과 율동이 함께 진행되어 지루할 틈이 없는 최고 인기 수업!</p>
+          <ul class="program-features">
+            <li>정통 마더구스 & 영어 동요</li>
+            <li>액티브 신체 활동 및 영어 게임</li>
+            <li>리듬 악기 놀이와 영어 체조</li>
+          </ul>
+          <a href="#contact" class="program-btn" id="progBtnMusic">상담 문의하기 <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="program-card p-story reveal">
+          <div class="program-icon-box">📚</div>
+          <h3>Storybook Adventure</h3>
+          <p>세계적인 영어 명작 동화책 속 주인공이 되어봅니다! 인형극, 역할극, 손유희를 가미한 입체적인 스토리텔링을 통해 영어 문장 표현과 상상력을 쑥쑥 키웁니다.</p>
+          <ul class="program-features">
+            <li>교구가 가득한 입체 스토리텔링</li>
+            <li>연극 및 롤플레잉 놀이</li>
+            <li>독후 연계 단어 퀴즈</li>
+          </ul>
+          <a href="#contact" class="program-btn" id="progBtnStory">상담 문의하기 <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parent Reviews Section -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Parent Reviews</span>
+        <h2 class="section-title">학부모님들의 생생한 리뷰</h2>
+        <p class="section-desc">코코 선생님과 함께 영어 첫걸음을 시작한 가족들의 따뜻한 이야기입니다.</p>
+      </div>
+      
+      <div class="reviews-slider">
+        <!-- Review 1 -->
+        <div class="review-card reveal">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            선생님 에너지가 정말 넘치셔서 소극적이던 우리 민준이가 매주 영어 수업 요일만 손꼽아 기다려요. 집에서도 하루 종일 영어 율동 동요를 부르고 다녀요!
+          </p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">M</div>
+            <div class="reviewer-info">
+              <h4>6세 민준이 어머니</h4>
+              <p>방문 놀이 영어 수강 중</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review 2 -->
+        <div class="review-card reveal">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            재미있는 영어 동화 구연과 인형극 덕분에 아이가 거부감 없이 귀가 트이기 시작한 것 같아요. 엄마표 영어에 한계를 느꼈는데 코코 쌤 덕분에 고민 해결입니다.
+          </p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">Y</div>
+            <div class="reviewer-info">
+              <h4>5세 유나 아버님</h4>
+              <p>스토리텔링 클래스 수강 중</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review 3 -->
+        <div class="review-card reveal">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            파닉스를 쓰기로만 하면 금방 싫증 냈을 텐데, 매일 그리기랑 만들기로 연계해서 놀아주니까 정말 재미있게 익혀요! 알파벳 모양을 미술로 그리는 걸 좋아해요.
+          </p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">J</div>
+            <div class="reviewer-info">
+              <h4>7세 지호 어머니</h4>
+              <p>파닉스 & 아트 반 수강 중</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Consultation Section -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-details reveal">
+        <span class="section-tag">Get in Touch</span>
+        <h3>아이의 소중한 영어 첫걸음,<br>지금 상담해 보세요! 💌</h3>
+        <p>수업 형태(방문 그룹, 기관 단체 수업, 개별 케어) 및 시간 조율에 대해 친절하게 상담해 드립니다. 고민 말고 편하게 메일이나 문자 남겨주세요!</p>
+        
+        <ul class="contact-info-list">
+          <li class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-info-text">
+              <h4>연락처 (문자 환영)</h4>
+              <p>010-1234-5678</p>
+            </div>
+          </li>
+          <li class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-info-text">
+              <h4>이메일</h4>
+              <p>coco@englishkids.com</p>
+            </div>
+          </li>
+          <li class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-info-text">
+              <h4>활동 가능 지역</h4>
+              <p>서울 마포구, 서대문구, 용산구 일대</p>
+            </div>
+          </li>
+        </ul>
+        
+        <!-- Social Icons -->
+        <div class="social-links">
+          <a href="#" class="social-link" id="socInsta" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" id="socBlog" aria-label="Naver Blog"><i class="fa-solid fa-blog"></i></a>
+          <a href="#" class="social-link" id="socYoutube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <!-- Contact Form -->
+      <div class="contact-form-wrapper reveal">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="parentName">학부모님 성함</label>
+            <input type="text" id="parentName" class="form-control" placeholder="예: 김민준 학부모님" required>
+          </div>
+          <div class="form-group">
+            <label for="phoneNumber">연락처</label>
+            <input type="tel" id="phoneNumber" class="form-control" placeholder="예: 010-1234-5678" required>
+          </div>
+          <div class="form-group">
+            <label for="childAge">아이 연령 및 학습 경험</label>
+            <input type="text" id="childAge" class="form-control" placeholder="예: 6세, 영어가 처음이에요!" required>
+          </div>
+          <div class="form-group">
+            <label for="message">문의 사항</label>
+            <textarea id="message" class="form-control" placeholder="원하시는 수업 유형 및 문의하고 싶으신 내용을 편하게 작성해 주세요." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;" id="formSubmitBtn">
+            상담 신청하기 <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="logo" style="font-size: 22px;">
+        <span class="logo-icon" style="width: 32px; height: 32px; font-size: 16px;">🎈</span>
+        Teacher Coco
+      </div>
+      <p class="footer-text">© 2026 Teacher Coco. All Rights Reserved. Designed with 💛 for kids.</p>
+    </div>
+  </footer>
+
+  <!-- Local Script -->
+  <script src="app.js"></script>
+</body>
+</html>
